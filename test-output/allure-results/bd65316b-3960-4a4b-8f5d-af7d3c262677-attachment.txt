@@ -1,0 +1,52 @@
+[INFO] - [04-01-2026 16:46:30] [main] [com.automationexercices.listeners.TestNGListeners] - Test Execution started
+[INFO] - [04-01-2026 16:46:31] [main] [com.automationexercices.FileUtils] - File deleted: C:\Users\Hp\Desktop\Course\TAF\test-outputs\Logs\logs.log
+[INFO] - [04-01-2026 16:46:31] [main] [com.automationexercices.listeners.TestNGListeners] - Directories cleaned
+[INFO] - [04-01-2026 16:46:31] [main] [com.automationexercices.FileUtils] - Directory created: test-output/screenshots/
+[INFO] - [04-01-2026 16:46:31] [main] [com.automationexercices.FileUtils] - Directory created: test-output/recordings/
+[INFO] - [04-01-2026 16:46:31] [main] [com.automationexercices.FileUtils] - Directory created: src/test/resources/downloads/
+[INFO] - [04-01-2026 16:46:31] [main] [com.automationexercices.listeners.TestNGListeners] - Directories created
+[INFO] - [04-01-2026 16:46:31] [main] [com.automationexercices.utils.dataReader.PropertyReader] - Properties file loaded successfully
+[INFO] - [04-01-2026 16:46:31] [main] [com.automationexercices.listeners.TestNGListeners] - Properties loaded
+[INFO] - [04-01-2026 16:46:31] [main] [com.automationexercices.utils.report.AllureEnvironmentManager] - Allure environment variables set.
+[INFO] - [04-01-2026 16:46:34] [main] [com.automationexercices.utils.report.AllureBinaryManager] - Allure binaries already exist.
+[INFO] - [04-01-2026 16:46:34] [main] [com.automationexercices.listeners.TestNGListeners] - Allure environment set
+[INFO] - [04-01-2026 16:46:35] [main] [com.automationexercices.drivers.GUIDriver] - Initializing GUIDriver with browser: Edge
+[INFO] - [04-01-2026 16:46:36] [main] [com.automationexercices.drivers.GUIDriver] - Starting driver for browser: EDGE
+[INFO] - [04-01-2026 16:48:44] [main] [com.automationexercices.utils.actions.BrowserActions] - Navigated to URL: https://automationexercise.com
+[INFO] - [04-01-2026 16:48:44] [main] [com.automationexercices.utils.actions.BrowserActions] - Extension tab closed
+[INFO] - [04-01-2026 16:48:44] [main] [com.automationexercices.listeners.TestNGListeners] - Test Case validSignUpTC started
+[INFO] - [04-01-2026 16:48:46] [main] [com.automationexercices.utils.actions.BrowserActions] - Navigated to URL: https://automationexercise.com/login
+[INFO] - [04-01-2026 16:48:46] [main] [com.automationexercices.utils.actions.ElementActions] - Typed text 'Automation_Test' into element: By.cssSelector: [data-qa="signup-name"]
+[INFO] - [04-01-2026 16:48:47] [main] [com.automationexercices.utils.actions.ElementActions] - Typed text 'automationtest_1767537995323@gmail.com' into element: By.cssSelector: [data-qa="signup-email"]
+[INFO] - [04-01-2026 16:48:47] [main] [com.automationexercices.utils.actions.ElementActions] - initialLocation: (686, 405)
+[INFO] - [04-01-2026 16:48:47] [main] [com.automationexercices.utils.actions.ElementActions] - finalLocation: (686, 405)
+[INFO] - [04-01-2026 16:48:50] [main] [com.automationexercices.utils.actions.ElementActions] - Clicked on element: By.cssSelector: [data-qa="signup-button"]
+[INFO] - [04-01-2026 16:48:50] [main] [com.automationexercices.utils.actions.ElementActions] - initialLocation: (219, 324)
+[INFO] - [04-01-2026 16:48:50] [main] [com.automationexercices.utils.actions.ElementActions] - finalLocation: (219, 324)
+[INFO] - [04-01-2026 16:48:50] [main] [com.automationexercices.utils.actions.ElementActions] - Clicked on element: By.xpath: //input [@value='Mr']
+[INFO] - [04-01-2026 16:48:51] [main] [com.automationexercices.utils.actions.ElementActions] - Typed text 'P@ssw0rd' into element: By.id: password
+[INFO] - [04-01-2026 16:48:51] [main] [com.automationexercices.utils.actions.ElementActions] - Selected value '1' from dropdown: By.id: days
+[INFO] - [04-01-2026 16:48:51] [main] [com.automationexercices.utils.actions.ElementActions] - Selected value 'January' from dropdown: By.id: months
+[INFO] - [04-01-2026 16:48:52] [main] [com.automationexercices.utils.actions.ElementActions] - Selected value '2000' from dropdown: By.id: years
+[INFO] - [04-01-2026 16:48:52] [main] [com.automationexercices.utils.actions.ElementActions] - initialLocation: (199, 673)
+[INFO] - [04-01-2026 16:48:52] [main] [com.automationexercices.utils.actions.ElementActions] - finalLocation: (199, 673)
+[INFO] - [04-01-2026 16:48:52] [main] [com.automationexercices.utils.actions.ElementActions] - Clicked on element: By.id: newsletter
+[INFO] - [04-01-2026 16:48:52] [main] [com.automationexercices.utils.actions.ElementActions] - initialLocation: (199, 698)
+[INFO] - [04-01-2026 16:48:52] [main] [com.automationexercices.utils.actions.ElementActions] - finalLocation: (199, 698)
+[INFO] - [04-01-2026 16:48:52] [main] [com.automationexercices.utils.actions.ElementActions] - Clicked on element: By.id: optin
+[INFO] - [04-01-2026 16:48:53] [main] [com.automationexercices.utils.actions.ElementActions] - Typed text 'Automation_Firstname' into element: By.id: first_name
+[INFO] - [04-01-2026 16:48:53] [main] [com.automationexercices.utils.actions.ElementActions] - Typed text 'Automation_Lastname' into element: By.id: last_name
+[INFO] - [04-01-2026 16:48:53] [main] [com.automationexercices.utils.actions.ElementActions] - Typed text 'Automation_Company' into element: By.id: company
+[INFO] - [04-01-2026 16:48:53] [main] [com.automationexercices.utils.actions.ElementActions] - Typed text 'Automation_Address1' into element: By.id: address1
+[INFO] - [04-01-2026 16:48:54] [main] [com.automationexercices.utils.actions.ElementActions] - Typed text 'Automation_Address2' into element: By.id: address2
+[INFO] - [04-01-2026 16:48:54] [main] [com.automationexercices.utils.actions.ElementActions] - Selected value 'India' from dropdown: By.id: country
+[INFO] - [04-01-2026 16:48:54] [main] [com.automationexercices.utils.actions.ElementActions] - Typed text 'Automation_State' into element: By.id: state
+[INFO] - [04-01-2026 16:48:55] [main] [com.automationexercices.utils.actions.ElementActions] - Typed text 'Automation_City' into element: By.id: city
+[INFO] - [04-01-2026 16:48:55] [main] [com.automationexercices.utils.actions.ElementActions] - Typed text '12345' into element: By.id: zipcode
+[INFO] - [04-01-2026 16:48:55] [main] [com.automationexercices.utils.actions.ElementActions] - Typed text '1234567890' into element: By.id: mobile_number
+[INFO] - [04-01-2026 16:48:55] [main] [com.automationexercices.utils.actions.ElementActions] - initialLocation: (199, 1593)
+[INFO] - [04-01-2026 16:48:55] [main] [com.automationexercices.utils.actions.ElementActions] - finalLocation: (199, 1593)
+[INFO] - [04-01-2026 16:48:57] [main] [com.automationexercices.utils.actions.ElementActions] - Clicked on element: By.cssSelector: [data-qa="create-account"]
+[INFO] - [04-01-2026 16:49:06] [main] [com.automationexercices.apis.UserManagementAPI] - <html>
+  <body>{"responseCode": 200, "message": "Account deleted!"}</body>
+</html>
